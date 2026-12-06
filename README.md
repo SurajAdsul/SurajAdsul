@@ -6,6 +6,7 @@
 </p>
 
 <p align="center">
+  <a href="https://hemlockapps.com/apps/hemlock/"><img src="https://img.shields.io/badge/HemLock-hemlockapps.com-6d4fc2?style=flat-square&logo=apple&logoColor=white" /></a>
   <a href="https://agentfactory.live"><img src="https://img.shields.io/badge/Agent_Factory-agentfactory.live-155dfc?style=flat-square&logo=robotframework&logoColor=white" /></a>
   <a href="https://cuepilot.pages.dev"><img src="https://img.shields.io/badge/CuePilot-cuepilot.pages.dev-7c3aed?style=flat-square&logo=apple&logoColor=white" /></a>
   <a href="https://surajadsul.me"><img src="https://img.shields.io/badge/Website-surajadsul.me-18181b?style=flat-square&logo=googlechrome&logoColor=white" /></a>
@@ -16,6 +17,17 @@
 ---
 
 ### 🚀 What I'm building
+
+**HemLock** · [hemlockapps.com](https://hemlockapps.com/apps/hemlock/)<br/>
+*Be in the meeting. HemLock keeps the notes.*<br/>
+A meeting recorder for Mac, built to solve my own problem: good notes from my calls without a bot joining them. It notices when a call starts in Google Meet, Zoom or any other app and asks before it records. While you talk it writes a live transcript, one line per speaker, and when the call ends it writes the summary, the decisions and the action items. You can ask questions across all your meetings, search everything with ⌘K, and see your next meeting count down in the menu bar with Join one click away. Recordings, transcripts and notes stay on your Mac in an encrypted database. Electron, Effect and a Swift audio helper, with its backend on Cloudflare Workers. It is signed, notarized and updates itself, and free for 5 hours a month.
+
+<p align="center">
+  <a href="https://hemlockapps.com/apps/hemlock/">
+    <img src="assets/hemlock.png" width="640" alt="HemLock landing page" />
+  </a><br/>
+  <sub><a href="https://hemlockapps.com/apps/hemlock/download">Download for Mac</a> · Mac with Apple silicon · 5 free hours a month</sub>
+</p>
 
 **Agent Factory** · [agentfactory.live](https://agentfactory.live)<br/>
 *Hand it a ticket. Get a pull request.*<br/>
@@ -47,7 +59,6 @@ A free menu bar app for Mac. Select text in any app, pick an action, and CuePilo
 
 | Project | What it does |
 |---|---|
-| **Meeting Recorder** | macOS app that records every meeting and turns it into structured notes |
 | **Invisible** | Transparent, always-on-top coding assistant: captures the active window, runs OCR, suggests solutions |
 | **Macro Intel** *(coming soon)* | Macro view of the global economy and markets, with custom indicators for investment decisions |
 | **LinkedIn Commenter** | Playwright + OpenAI automation that finds posts by hashtag or keyword and comments on them |
