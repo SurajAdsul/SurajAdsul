@@ -24,7 +24,7 @@ A meeting recorder for Mac, built to solve my own problem: good notes from my ca
 
 <p align="center">
   <a href="https://hemlockapps.com/apps/hemlock/">
-    <img src="assets/hemlock.png" width="640" alt="HemLock landing page" />
+    <img src="assets/hemlock.png" width="720" alt="HemLock: a meeting summary with the Meeting detected notice" />
   </a><br/>
   <sub><a href="https://hemlockapps.com/apps/hemlock/download">Download for Mac</a> · Mac with Apple silicon · 5 free hours a month</sub>
 </p>
