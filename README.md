@@ -20,7 +20,7 @@
 
 **HemLock** · [hemlockapps.com](https://hemlockapps.com/apps/hemlock/)<br/>
 *Be in the meeting. HemLock keeps the notes.*<br/>
-A meeting recorder for Mac, built to solve my own problem: good notes from my calls without a bot joining them. It notices when a call starts in Google Meet, Zoom or any other app and asks before it records. While you talk it writes a live transcript, one line per speaker, and when the call ends it writes the summary, the decisions and the action items. You can ask questions across all your meetings, search everything with ⌘K, and see your next meeting count down in the menu bar with Join one click away. Recordings, transcripts and notes stay on your Mac in an encrypted database. Electron, Effect and a Swift audio helper, with its backend on Cloudflare Workers. It is signed, notarized and updates itself, and free for 5 hours a month.
+A meeting recorder for Mac, built to solve my own problem: good notes from my calls without a bot joining them. It notices when a call starts in Google Meet, Zoom or any other app and asks before it records. While you talk it writes a live transcript, one line per speaker, and when the call ends it writes the summary, the decisions and the action items. You can ask questions across all your meetings, search everything with ⌘K, and see your next meeting count down in the menu bar with Join one click away. Recordings, transcripts and notes stay on your Mac in an encrypted database. It is signed, notarized and updates itself, and free for 5 hours a month.
 
 <p align="center">
   <a href="https://hemlockapps.com/apps/hemlock/">
